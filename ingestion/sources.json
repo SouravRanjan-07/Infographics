@@ -1,0 +1,27 @@
+[
+  {
+    "name": "The Hindu National",
+    "url": "https://www.thehindu.com/news/national/?service=rss",
+    "source_type": "news"
+  },
+  {
+    "name": "Indian Express Opinion",
+    "url": "https://indianexpress.com/section/opinion/feed/",
+    "source_type": "opinion"
+  },
+  {
+    "name": "Indian Express India News",
+    "url": "https://indianexpress.com/section/india/feed/",
+    "source_type": "news"
+  },
+  {
+    "name": "PIB English Press Releases",
+    "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1",
+    "source_type": "government"
+  },
+  {
+    "name": "Livemint Economy",
+    "url": "https://www.livemint.com/rss/economy",
+    "source_type": "economy"
+  }
+]

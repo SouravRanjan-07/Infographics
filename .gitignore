@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+/app/frontend/node_modules/
+.next/
+/app/frontend/.next/
+out/
+/app/frontend/out/
+build/
+/app/frontend/build/
+
+# IDEs & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.gemini/
+
+# Environment configurations (DO NOT COMMIT SECRETS)
+.env
+.env*.local
+
+# SQLite & Qdrant database (uncomment if you want to deploy with an empty DB)
+# database/database.db
+# storage/embeddings/qdrant_db/
+
+# Ignore Qdrant lock files
+storage/embeddings/qdrant_db/.lock
+*.lock
